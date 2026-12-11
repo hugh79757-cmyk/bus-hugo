@@ -1,0 +1,13 @@
+# Bus Routes Guide SEO/GEO information
+# Site: https://bus.techpawz.com/
+
+## Site topic
+Compare bus routes, prices, and schedules. Your English-language guide to comfortable and affordable bus travel.
+
+## Main paths
+- / : Home
+- /posts/ : All posts
+- /sitemap.xml : All post URLs and modification dates
+
+## SEO/GEO metadata
+- Home: WebSite + Organization JSON-LD, meta description, og:image fallback
